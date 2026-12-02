@@ -4,6 +4,8 @@ Estação de trabalho de áudio gratuita para gravar, editar, mixar e exportar m
 
 Este repositório reúne **somente os instaladores e pacotes oficiais** do OpenDAW. O código-fonte do aplicativo e do site é mantido em repositórios privados.
 
+> **Windows:** a v1.3.2 saiu sem o módulo nativo do koffi para Windows e podia abrir sem janela. Baixe a **v1.3.3** ou execute o `Reparar-OpenDAW-1.3.2.ps1` anexado na release da v1.3.3.
+
 **[Baixar a versão mais recente](https://github.com/Frankwillians/opendaw-releases/releases/latest)** · **[Abrir a versão web](https://opendawproject.vercel.app)** · **[Site oficial](https://opendaw-site.vercel.app)**
 
 ## Downloads
@@ -47,7 +49,7 @@ No Windows instalado, o aplicativo pode baixar e iniciar o novo Setup. Na web, n
 
 **Se você usa a versão 1.2.1 ou anterior**, baixe uma versão atual pelo site ou por este repositório uma vez: essas versões antigas ainda usam o canal anterior de atualizações.
 
-Antes de atualizar, salve seu trabalho e faça uma cópia dos projetos importantes. O [histórico de versões](https://github.com/Frankwillians/opendaw-releases/releases) reúne as notas de cada lançamento; as notas da v1.2.7 também ficam versionadas em [`releases/v1.2.7.md`](releases/v1.2.7.md).
+Antes de atualizar, salve seu trabalho e faça uma cópia dos projetos importantes. O [histórico de versões](https://github.com/Frankwillians/opendaw-releases/releases) reúne as notas de cada lançamento; as notas da v1.3.3 também ficam versionadas em [`releases/v1.3.3.md`](releases/v1.3.3.md).
 
 ## Apoie o OpenDAW
 
